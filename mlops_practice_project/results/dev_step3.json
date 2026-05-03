@@ -1,0 +1,20 @@
+{
+  "alerts": [
+    {
+      "feature": "model_params_millions",
+      "train_mean": 1904.1666666666667,
+      "live_mean": 1500.0,
+      "shift": 404.16666666666674,
+      "threshold": 500,
+      "status": "OK"
+    },
+    {
+      "feature": "queue_depth",
+      "train_mean": 7.666666666666667,
+      "live_mean": 8.0,
+      "shift": 0.33333333333333304,
+      "threshold": 5,
+      "status": "OK"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+gpu_memory_gb,batch_size,model_params_millions,queue_depth,job_completion_min
+16,32,125,3,12
+40,64,500,7,34
+8,16,50,1,8
+80,256,7000,18,140
+24,32,250,5,22
+64,128,3500,12,90

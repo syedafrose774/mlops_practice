@@ -1,0 +1,3 @@
+{"timestamp": 1777819318.849362, "input": {"gpu_memory_gb": 40, "batch_size": 64, "model_params_millions": 1500, "queue_depth": 8}, "prediction": 49.12934365683322}
+{"timestamp": 1777819323.056062, "input": {"gpu_memory_gb": 40, "batch_size": 64, "model_params_millions": 1500, "queue_depth": 8}, "prediction": 49.12934365683322}
+{"timestamp": 1777819832.3571444, "input": {"gpu_memory_gb": 40, "batch_size": 64, "model_params_millions": 1500, "queue_depth": 8}, "prediction": 49.12934365683322}
